@@ -1,0 +1,11 @@
+node_modules
+.cache
+dist
+build
+.env
+.env.*
+!.env.example
+vercel
+.yarn
+.pnp.cjs
+.pnp.loader.mjs
